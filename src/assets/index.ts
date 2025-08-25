@@ -4,4 +4,7 @@ export const Icons = {
     icClose: require("./icons/ic_close.png"),
     icLine: require("./icons/ic_line.png"),
     icMail: require("./icons/ic_mail.png"),
+    icSearch: require("./icons/ic_search.png"),
+    icCart: require("./icons/ic_cart.png"),
+    icNoti: require("./icons/ic_noti.png"),
 }

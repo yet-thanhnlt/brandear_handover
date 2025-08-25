@@ -15,6 +15,8 @@ import LoadingForgotPass from './src/features/auth/screens/LoadingForgotPass';
 import SendEmailPassword from './src/features/auth/screens/SendEmailPassword';
 import SendEmailPasswordComplete from './src/features/auth/screens/SendEmailPasswordComplete';
 import ResetPassword from './src/features/auth/screens/ResetPassword';
+import Register from './src/features/auth/screens/Register';
+import Favorite from './src/features/auth/screens/Favorite';
 
 const Stack = createStackNavigator();
 
@@ -49,6 +51,16 @@ function App() {
           <Stack.Screen
             name="ResetPassword"
             component={ResetPassword}
+            options={{ headerShown: false }}
+          />
+          <Stack.Screen
+            name="Register"
+            component={Register}
+            options={{ headerShown: false }}
+          />
+          <Stack.Screen
+            name="Favorite"
+            component={Favorite}
             options={{ headerShown: false }}
           />
         </Stack.Navigator>

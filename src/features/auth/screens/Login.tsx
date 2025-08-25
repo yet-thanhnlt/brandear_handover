@@ -20,6 +20,9 @@ const LoginScreen = () => {
   const onPressForgotPass = () => {
     navigation.navigate('LoadingForgotPass');
   };
+  const onPressRegister = () => {
+    navigation.navigate('Register');
+  };
   return (
     <SafeAreaView style={styles.safe}>
       <ScrollView
@@ -97,7 +100,10 @@ const LoginScreen = () => {
             <Text style={styles.sectionTitle}>初めてご利用の方は</Text>
             <View style={styles.sectionLine} />
           </View>
-          <TouchableOpacity style={styles.registerButton}>
+          <TouchableOpacity
+            style={styles.registerButton}
+            onPress={onPressRegister}
+          >
             <Text style={styles.registerButtonText}>新規登録</Text>
           </TouchableOpacity>
         </View>
